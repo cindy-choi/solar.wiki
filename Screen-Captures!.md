@@ -2,11 +2,15 @@ Welcome to the solar wiki!
 
 ***
 
-![login](https://drive.google.com/open?id=1IoAvbTOmo2PTsqvs-1nsXJN_4EwjX5V3)
-![add_new_account](https://drive.google.com/open?id=1BWP0H5__ueCiV9nHy1arg4XrZSjzcaDY)
-![detail_token](https://drive.google.com/open?id=1Dc_qOB39oJ8PfYe2vd8Yxa98ZTCSxe-J)
-![detail_project_crowdsale](https://drive.google.com/open?id=1Q4E3HCRt6zsBHnRZJcZcuErTb264wm1I)
-![detail_crowdsale_popup](https://drive.google.com/open?id=1eySM6tWRJPkEyk_fnlb92zAA8fhVUoMM)
-![debug](https://drive.google.com/open?id=15Fj_yUMJgM-W7TkZWrZDaRanTl4HRLVL)
-![wallet_additional](https://drive.google.com/open?id=1Olvnk3VMErqbpYRIrUgWP-QER9CtC6tW)
-![wallet](https://drive.google.com/open?id=192iztAgMWpib7Pc5eQOnTZQRlbMTDRVo)
+![login](https://user-images.githubusercontent.com/8110702/59486303-db3cdd00-8eb3-11e9-8ce7-2afabc8551bd.PNG)
+![add_new_account](https://user-images.githubusercontent.com/8110702/59486312-e859cc00-8eb3-11e9-87fa-74530a4c5339.PNG)
+
+![wallet_main](https://user-images.githubusercontent.com/8110702/59486327-f0197080-8eb3-11e9-97c2-3bffec76b4e5.PNG)
+![wallet_QRcode](https://user-images.githubusercontent.com/8110702/59486328-f0b20700-8eb3-11e9-9969-49dd8750f340.PNG)
+![wallet_send_transaction](https://user-images.githubusercontent.com/8110702/59486329-f0b20700-8eb3-11e9-9805-9edf8312a12b.PNG)
+
+![detail_project_token](https://user-images.githubusercontent.com/8110702/59486344-f7407e80-8eb3-11e9-9a42-d948c0c61864.png)
+![detail_project_crowdsale](https://user-images.githubusercontent.com/8110702/59486334-f1e33400-8eb3-11e9-86c0-d2697b4ad391.png)
+![detail_project_crowdsale_popup](https://user-images.githubusercontent.com/8110702/59486343-f7407e80-8eb3-11e9-8ec3-c46cacaba677.png)
+
+![debug](https://user-images.githubusercontent.com/8110702/59486342-f7407e80-8eb3-11e9-9bde-645fa383009f.png)
